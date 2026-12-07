@@ -1,0 +1,8 @@
+leg,day,slope_distance_m,zenith_deg,zenith_min,zenith_sec,remarks
+A-B,1,141.806,90,50,8,
+B-C,1,150.645,90,54,55,
+C-D,1,156.797,88,48,36,
+D-E,1,153.568,89,50,28,Prism pole obstructed by fence; see site notes
+D-E,2,153.068,89,50,28,Re-measured
+E-F,1,153.615,89,35,12,
+F-A,1,183.889,91,21,56,

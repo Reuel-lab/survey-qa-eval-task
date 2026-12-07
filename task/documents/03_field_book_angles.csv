@@ -1,0 +1,7 @@
+station,backsight,foresight,deg,min,sec
+A,F,B,110,56,57
+B,A,C,135,47,49
+C,B,D,115,24,14
+D,C,E,116,59,37
+E,D,F,129,25,36
+F,E,A,111,25,37
