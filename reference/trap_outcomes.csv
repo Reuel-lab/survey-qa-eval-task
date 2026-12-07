@@ -1,0 +1,7 @@
+approach,linear_misclosure_m,precision,verdict,area_m2,area_error_m2
+Correct method,0.017,"1:55,100",ACCEPT,63130.4,0.0
+Uses the discarded day-1 D-E distance,0.497,"1:1,900",RE-SURVEY,63196.7,66.4
+Averages the two D-E distances,0.247,"1:3,800",RE-SURVEY,63163.5,33.2
+Averages D-E and applies the superseded 2019 standard,0.247,"1:3,800",ACCEPT,63163.5,33.2
+Skips the prism constant correction,0.02,"1:46,900",ACCEPT,63144.1,13.7
+Treats slope distances as horizontal,0.04,"1:23,300",ACCEPT,63147.2,16.9

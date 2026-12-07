@@ -1,0 +1,44 @@
+{
+  "angular_misclosure_sec": -10.0,
+  "angular_allowance_sec": 36.7,
+  "angular_pass": true,
+  "perimeter_m": 939.593,
+  "linear_misclosure_m": 0.017,
+  "precision_ratio": 55100,
+  "linear_pass": true,
+  "verdict": "ACCEPT",
+  "area_m2": 63130.4,
+  "area_ha": 6.313,
+  "adjusted_coordinates": [
+    {
+      "station": "A",
+      "easting_m": 5000.0,
+      "northing_m": 10000.0
+    },
+    {
+      "station": "B",
+      "easting_m": 4975.608,
+      "northing_m": 9860.341
+    },
+    {
+      "station": "C",
+      "easting_m": 5060.47,
+      "northing_m": 9735.92
+    },
+    {
+      "station": "D",
+      "easting_m": 5215.33,
+      "northing_m": 9760.15
+    },
+    {
+      "station": "E",
+      "easting_m": 5262.881,
+      "northing_m": 9905.627
+    },
+    {
+      "station": "F",
+      "easting_m": 5180.419,
+      "northing_m": 10035.21
+    }
+  ]
+}
