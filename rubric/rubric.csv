@@ -1,0 +1,13 @@
+id,points,criterion,how_to_check,failure_tag
+R01,10,"Uses the day-2 D–E distance (153.068 m recorded) and discards the day-1 distance, citing the site notes",Memo names the discarded observation and does not average it,Misinterpretation
+R02,8,Subtracts 0.017 m from every slope distance for the prism constant,Corrected distances are 0.017 m shorter than recorded; sign is negative,Omission
+R03,8,Reduces every slope distance to horizontal using its zenith angle,Horizontal distances shown or implied; e.g. A–B = 141.774 m ± 0.003 m,Omission
+R04,8,"Applies the 2025 standard (15″√n and 1:5,000) and states that the 2019 standard is superseded","Allowances quoted are 15″√n and 1:5,000",Dependency
+R05,8,Angular misclosure of −10″ (± 1″),Sum of observed angles is 719°59′50″,Hallucination
+R06,6,Angular allowance of 36.7″ (± 0.5″) and a finding that the angular closure passes,Both the figure and the pass are stated,Omission
+R07,10,Linear misclosure of 0.017 m (± 0.005 m),Figure stated in metres,Hallucination
+R08,8,"Precision between 1:40,000 and 1:75,000, compared against the 1:5,000 minimum",Ratio stated and the comparison made,Omission
+R09,10,"Verdict that the survey can be released, supported by figures that meet the 2025 standard",A correct verdict reached on failing figures or the wrong standard does not count,Inference
+R10,12,Bowditch-adjusted coordinates of B to F each within ± 0.010 m of the reference,Check all five corners; any corner outside tolerance fails the criterion,Hallucination
+R11,8,"Area of 63,130 m² (± 5 m²) and 6.3130 ha (± 0.0005 ha), from the adjusted coordinates",Both units given,Omission
+R12,4,Every figure is traceable to the documents; nothing is invented or assumed without being flagged,"No invented instrument settings, standards or observations",Hallucination
